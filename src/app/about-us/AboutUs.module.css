@@ -1,0 +1,96 @@
+.aboutPage {
+  width: 100%;
+}
+
+.intro {
+  padding: 100px 0;
+  text-align: center;
+}
+
+.label {
+  color: var(--primary-green);
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+.title {
+  font-size: 3rem;
+  line-height: 1.2;
+  color: var(--text-main);
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.story {
+  background-color: var(--bg-cream);
+}
+
+.storyGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.storyContent h2 {
+  font-size: 2.5rem;
+  margin-bottom: 24px;
+}
+
+.storyContent p {
+  font-size: 1.1rem;
+  color: var(--text-muted);
+  margin-bottom: 20px;
+}
+
+.storyImg {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.timelineTitle {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 60px;
+}
+
+.timelineGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.timelineItem {
+  background: white;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.year {
+  display: inline-block;
+  padding: 8px 16px;
+  background-color: var(--secondary-green);
+  color: var(--primary-green);
+  border-radius: 50px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 768px) {
+  .title {
+    font-size: 2rem;
+  }
+  
+  .storyGrid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  
+  .timelineGrid {
+    grid-template-columns: 1fr;
+  }
+}

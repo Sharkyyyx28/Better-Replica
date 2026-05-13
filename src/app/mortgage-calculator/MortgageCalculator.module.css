@@ -1,0 +1,153 @@
+.calculatorPage {
+  width: 100%;
+}
+
+.hero {
+  background-color: var(--bg-cream);
+  padding: 80px 0;
+  text-align: center;
+}
+
+.title {
+  font-size: 3rem;
+  margin-bottom: 16px;
+  color: var(--primary-green);
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  color: var(--text-muted);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.calculatorSection {
+  background-color: var(--white);
+}
+
+.calculatorGrid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 60px;
+  align-items: start;
+}
+
+.inputGroup {
+  margin-bottom: 32px;
+}
+
+.inputGroup label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 12px;
+  font-size: 1rem;
+}
+
+.inputWrapper {
+  display: flex;
+  align-items: center;
+  border: 2px solid var(--soft-border);
+  border-radius: 8px;
+  padding: 12px 16px;
+  background: white;
+  transition: border-color 0.3s;
+}
+
+.inputWrapper:focus-within {
+  border-color: var(--secondary-green);
+}
+
+.inputWrapper input {
+  border: none;
+  outline: none;
+  width: 100%;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.prefix, .suffix {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  padding: 0 8px;
+}
+
+.slider {
+  width: 100%;
+  margin-top: 20px;
+  accent-color: var(--primary-green);
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.select {
+  width: 100%;
+  padding: 16px;
+  border: 2px solid var(--soft-border);
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  background-color: white;
+  cursor: pointer;
+}
+
+.results {
+  position: sticky;
+  top: 120px;
+}
+
+.paymentCard {
+  background-color: var(--primary-green);
+  color: var(--white);
+  padding: 40px;
+  border-radius: 16px;
+}
+
+.paymentCard h3 {
+  font-size: 1.2rem;
+  margin-bottom: 16px;
+  opacity: 0.8;
+}
+
+.amount {
+  font-size: 3.5rem;
+  font-weight: 700;
+  margin-bottom: 32px;
+}
+
+.breakdown {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.breakdownItem {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding-bottom: 12px;
+}
+
+.breakdownItem span:first-child {
+  opacity: 0.8;
+}
+
+@media (max-width: 900px) {
+  .calculatorGrid {
+    grid-template-columns: 1fr;
+  }
+  
+  .results {
+    position: static;
+  }
+  
+  .amount {
+    font-size: 2.5rem;
+  }
+}
